@@ -1,5 +1,5 @@
 * [[HOME]]
-* [Reports](https://github.com/dt-hmatsuoka/wiki-sample/wiki/Reports)
+* [[Reports]]
     * [sample](https://github.com/dt-hmatsuoka/wiki-sample/wiki/Reports-sample)
-    * [調査ーB](https://github.com/dt-hmatsuoka/wiki-sample/wiki/%E8%AA%BF%E6%9F%BBB)
-    * [確認-B](https://github.com/dt-hmatsuoka/wiki-sample/wiki/%E7%A2%BA%E8%AA%8DB)
+    * [調査-B](https://github.com/dt-hmatsuoka/wiki-sample/wiki/%E8%AA%BF%E6%9F%BBB)
+    * [[確認B]]
